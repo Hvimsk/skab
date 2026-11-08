@@ -1,0 +1,18 @@
+{
+ "revision": "0.3",
+ "status": "Construction examples only; NOT a production or drilling specification",
+ "module_width": 800,
+ "carcass_depth": 982,
+ "lower_height": 1980,
+ "upper_height": 400,
+ "plinth_height": 90,
+ "panel_thickness": 18,
+ "back_thickness": 9,
+ "door_thickness": 18,
+ "door_gap": 3,
+ "alcove_width": 1000,
+ "overall_width": 4500,
+ "right_setback": 600,
+ "shoe_shelf_slope_degrees": 15,
+ "shoe_shelf_depth": 400
+}
