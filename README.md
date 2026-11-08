@@ -1,3 +1,34 @@
+# Current revision: v0.4 — floor-assembled boxes
+
+Start with output/v04/Cabinet_Render_v04.png, Cabinet_Inside_v04.png and
+Cabinet_Raising_v04.png. These are rendered from CAD solids, not generated imagery.
+Cabinet_v04.step preserves separate named parts. Sources: design_v04/build.py and
+parameters.json. Python requires CadQuery, VTK (9.5 with EGL for headless rendering)
+and Pillow. Example: python design_v04/build.py. DejaVu fonts are used at Linux paths.
+
+2300 mm boxes, no separate plinth, 980 mm carcasses with 2 mm gap and 18 mm doors
+(total depth 1000 mm). Ceiling 2550 mm; painted upper infill fitted after raising.
+Adjacent boxes use separate 18 mm sides (36 mm total). Open wardrobe is west-facing,
+fronts face south (-Y); view reflects this updated coordinate convention.
+
+Assemble and brace each bare box lying on its back, raise separately, level and
+secure before fitting shelves, doors and infill. Bare rectangular box peak is
+2500.08 mm (49.92 mm theoretical clearance); at full 1000 mm depth peak is
+2507.99 mm (42.01 mm clearance). This assumes a level floor and flat ceiling;
+packing, feet, protrusions and irregularities reduce clearance. Each module,
+including the wardrobe and tapered end, needs its own handling check. No lift
+weights, screws, hinges, load ratings or production machining are approved.
+Door clearances and final floor packing also remain to be resolved.
+
+Ceiling height and perpendicular offsets (900/1000 mm to inner/outer door trim)
+are user measurements. The 4500 mm overall width, 800 mm modules, 1000 mm alcove,
+and 600 mm angled-end setback are still illustrative. Colours are a design study,
+not a finish sample. Earlier construction PDFs and renders below are historical.
+
+Git tag v0.4 records this revision; history.bundle preserves all versions.
+
+---
+
 # Aktuel revision: konstruktionseksempler v0.3
 
 Start med `output/Cabinet_Construction.pdf` (6 sider). Den viser:
