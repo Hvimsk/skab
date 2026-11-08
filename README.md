@@ -1,3 +1,24 @@
+# Current revision: orientation study v0.2
+
+The current design intent is shown by `revisions/layout_v02.py` and its JSON
+parameters. Run that script to regenerate the corrected schematic plan.
+The wardrobe is accessed from the entrance hall on the WEST end of the cabinet.
+Shoes and jackets are on the cabinet end partition, facing west. The main
+cupboard doors face SOUTH into the large room. The right-hand end follows a
+sloping wall. Its precise geometry and both doorway positions remain unmeasured.
+
+**The v0.1 3D model, STEP and booklet below are historical and superseded in
+orientation. They have NOT yet been rebuilt for v0.2.** They must not be treated
+as the current arrangement. No door-opening angle or door size is verified.
+The new plan deliberately has no dimension callouts; its numerical parameters
+only lay out the explanatory drawing and do not represent measured dimensions.
+
+The Git history preserves v0.1 and v0.2; the archive includes a portable bundle.
+
+---
+
+## Historical v0.1 notes
+
 # Entrance cabinet - concept v0.1
 
 First design study based on the user's two room sketches and clarified intent:
