@@ -10,6 +10,9 @@ and the relevant decision notes. The latest user messages override these notes.
   frame/back-panel detail; it is not integrated with the bicycle. User has
   confirmed solid brick and a 40–50 mm plinth with plastic packers underneath. Do not
   treat the old double-sided boxes or floor-raising sequence as binding.
+- Latest correction after construction_v12: remove the visible front post,
+  investigate slimmer rear battens and conceal rear joints with the back panel.
+  See docs/rear-fixings-refinement.md; this is not yet drawn or load-checked.
 - Never shrink a bicycle or omit a collision merely to make a render fit.
 - Use actual CAD geometry for technical renders. Keep revisions reproducible.
 - Update HANDOFF.md and README when decisions change. Record unresolved

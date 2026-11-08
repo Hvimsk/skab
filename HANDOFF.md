@@ -6,6 +6,15 @@ Læs denne fil først. Brugerens nyere beskeder har altid forrang.
 
 ## 1. Aktuel status og næste opgave
 
+**Nyeste korrektion, efter v0.12:** Brugeren ønsker slankere væglægter og vil
+flytte/undvære stolpen ved forkanten, så de bageste fastgørelser kan skjules af
+bagpladen. [Læs præciseringen](docs/rear-fixings-refinement.md). Dette er nyere
+end principskitsen nedenfor og endnu ikke indtegnet. Arbejd mod bærende
+pladeskillevægge understøttet af soklen og forbundet ved bagkant/top/bund;
+regn ikke en tynd beklædningsplade som erstatning for frontstolpens funktion.
+Bagpladen skjuler forbindelser bag sig, men ikke automatisk sine egne skruer.
+
+
 Repo: **Hvimsk/skab**, branch **main**. Brugeren har udtrykkeligt tilladt, at
 projektets kode, tegninger, noter og øvrigt materiale lægges her.
 

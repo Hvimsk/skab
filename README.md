@@ -3,7 +3,11 @@
 **Ny agent: læs [HANDOFF.md](HANDOFF.md) først.** Den samler mål, valg,
 antagelser, åbne spørgsmål og instruktioner til at genskabe CAD.
 
-**Nyeste konstruktionsretning:** Brugeren foreslår nu et træskelet bygget
+**Seneste præcisering:** Slankere væglægter og forbindelser bagtil, skjult af
+bagpladen; den forreste stolpe ønskes fjernet. [Se den nye retning](docs/rear-fixings-refinement.md).
+Dette er endnu ikke ændret i CAD-principskitsen.
+
+**Konstruktionsbaggrund:** Brugeren foreslår et træskelet bygget
 stående på stedet. [Se forslaget og afklaringerne](docs/frame-construction-proposal.md).
 Det nye [CAD-principudsnit](deliverables/construction_v12/Back_Panel_Construction_v12.png)
 viser sokkel, stolper og bagplademontage indefra. [Detaljenoter](docs/back-panel-and-plinth-v12.md).
