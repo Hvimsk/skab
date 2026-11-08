@@ -1,0 +1,238 @@
+{
+  "measurement_note": "1020 mm is the user's upright bicycle depth. The legacy bicycle generator's saddle parameter is used to calibrate this depth; it is not a newly measured riding saddle height. All other bicycle geometry remains illustrative.",
+  "confirmed_bicycle_dimensions_mm": {
+    "upright_maximum_depth_at_saddle": 1020,
+    "handlebar_outer_width": 460
+  },
+  "sampled_model_dimensions_mm": [
+    459.9982096289644,
+    1019.8411134606438,
+    1749.920552285294
+  ],
+  "mesh_tolerance_mm": 0.6,
+  "status": "Alternatives, not a final selection. Static fit of an illustrative bicycle only; holder, hinge envelopes, opening/insertion movement and real bicycle silhouette are not verified. Dimensions exclude projecting handles. Full-height single doors need final panel and hinge specification.",
+  "cases": {
+    "pocket": {
+      "yaw_degrees": 33,
+      "translation_mm": [
+        2143.2993387030283,
+        -331.45055412743227,
+        20
+      ],
+      "minimum_clearance_mm": 19.047875112839392,
+      "clearances_mm": {
+        "rear_left": 45.91061543068804,
+        "right": 19.047875112839392,
+        "back": 21.230040938450543,
+        "closed_door": 20.577750670185537,
+        "chamfer": 224.74100521720266,
+        "return_conservative": 19.047875112838938
+      },
+      "projected_width_mm": 749.0415094564728,
+      "projected_depth_mm": 931.1922083913639,
+      "static_model_fits": true,
+      "real_bicycle_fit_verified": false,
+      "holder_included": false,
+      "insertion_path_verified": false,
+      "cad_validation": {
+        "solid_intersections_checked": 24,
+        "bicycle_cabinet_overlap_mm3": 0,
+        "closed_door_count": 3,
+        "fixed_wardrobe_screen_count": 1,
+        "valid_solids": 151
+      }
+    },
+    "wide": {
+      "yaw_degrees": 35,
+      "translation_mm": [
+        2123.6944316104386,
+        -331.5561345186369,
+        20
+      ],
+      "minimum_clearance_mm": 25.652056803869527,
+      "clearances_mm": {
+        "rear_left": 25.652056803869527,
+        "right": 25.652056803869527,
+        "back": 27.818547074089565,
+        "closed_door": 25.652056803869527,
+        "chamfer": 225.7072723294816
+      },
+      "projected_width_mm": 762.695886392261,
+      "projected_depth_mm": 919.5293961220409,
+      "static_model_fits": true,
+      "real_bicycle_fit_verified": false,
+      "holder_included": false,
+      "insertion_path_verified": false,
+      "cad_validation": {
+        "solid_intersections_checked": 0,
+        "bicycle_cabinet_overlap_mm3": 0,
+        "closed_door_count": 3,
+        "fixed_wardrobe_screen_count": 1,
+        "valid_solids": 149
+      }
+    },
+    "deeper": {
+      "yaw_degrees": 13.5,
+      "translation_mm": [
+        2298.086827877295,
+        -377.1302654272167,
+        20
+      ],
+      "minimum_clearance_mm": 21.444109810463033,
+      "clearances_mm": {
+        "rear_left": 21.444109810463033,
+        "right": 21.444109810463033,
+        "back": 22.471641575762476,
+        "closed_door": 21.444109810463033,
+        "chamfer": 143.52153337204481
+      },
+      "projected_width_mm": 571.1117803790743,
+      "projected_depth_mm": 1009.0842486137744,
+      "static_model_fits": true,
+      "real_bicycle_fit_verified": false,
+      "holder_included": false,
+      "insertion_path_verified": false,
+      "cad_validation": {
+        "solid_intersections_checked": 2,
+        "bicycle_cabinet_overlap_mm3": 0,
+        "closed_door_count": 3,
+        "fixed_wardrobe_screen_count": 1,
+        "valid_solids": 151
+      }
+    }
+  },
+  "ordinary_1000mm_deep_bays": {
+    "600": {
+      "yaw_degrees": 15.5,
+      "translation_mm": [
+        2315.0403303794646,
+        -336.8497229295018,
+        20
+      ],
+      "minimum_clearance_mm": -14.895477353356398,
+      "clearances_mm": {
+        "rear_left": -14.895477353356455,
+        "right": -13.895805212630421,
+        "back": -14.895477353356398,
+        "closed_door": -14.895477353356455,
+        "chamfer": 102.93486062971442
+      },
+      "projected_width_mm": 592.7912825659868,
+      "projected_depth_mm": 1002.7909547067129,
+      "static_model_fits": false,
+      "real_bicycle_fit_verified": false,
+      "holder_included": false,
+      "insertion_path_verified": false
+    },
+    "650": {
+      "yaw_degrees": 19.0,
+      "translation_mm": [
+        2277.112241447023,
+        -337.7639250297647,
+        20
+      ],
+      "minimum_clearance_mm": -7.962916402684698,
+      "clearances_mm": {
+        "rear_left": -7.962916402684641,
+        "right": -7.0142476175137745,
+        "back": -7.962916402684698,
+        "closed_door": -7.962916402684641,
+        "chamfer": 129.99291277808788
+      },
+      "projected_width_mm": 628.9771640201986,
+      "projected_depth_mm": 988.9258328053694,
+      "static_model_fits": false,
+      "real_bicycle_fit_verified": false,
+      "holder_included": false,
+      "insertion_path_verified": false
+    },
+    "700": {
+      "yaw_degrees": 22.5,
+      "translation_mm": [
+        2238.89663931196,
+        -338.02815589843294,
+        20
+      ],
+      "minimum_clearance_mm": -0.5080908006448226,
+      "clearances_mm": {
+        "rear_left": -0.5080908006445952,
+        "right": 1.6913837241145302,
+        "back": -0.5080908006448226,
+        "closed_door": -0.5080908006448226,
+        "chamfer": 157.52008991430853
+      },
+      "projected_width_mm": 662.8167070765301,
+      "projected_depth_mm": 974.0161816012896,
+      "static_model_fits": false,
+      "real_bicycle_fit_verified": false,
+      "holder_included": false,
+      "insertion_path_verified": false
+    },
+    "750": {
+      "yaw_degrees": -153.5,
+      "translation_mm": [
+        2446.913238313443,
+        -656.2804389180164,
+        20
+      ],
+      "minimum_clearance_mm": 5.798020571818938,
+      "clearances_mm": {
+        "rear_left": 5.798020571819052,
+        "right": 9.74609151038021,
+        "back": 5.798020571818938,
+        "closed_door": 5.7980205718188245,
+        "chamfer": 20.882349234185767
+      },
+      "projected_width_mm": 698.455887917801,
+      "projected_depth_mm": 961.4039588563624,
+      "static_model_fits": true,
+      "real_bicycle_fit_verified": false,
+      "holder_included": false,
+      "insertion_path_verified": false
+    },
+    "800": {
+      "yaw_degrees": -149.0,
+      "translation_mm": [
+        2438.781673497778,
+        -659.8641833542787,
+        20
+      ],
+      "minimum_clearance_mm": 14.762729588794627,
+      "clearances_mm": {
+        "rear_left": 14.762729588794627,
+        "right": 14.762729588794173,
+        "back": 16.480125097911355,
+        "closed_door": 14.762729588794627,
+        "chamfer": 72.63153166472989
+      },
+      "projected_width_mm": 734.4745408224113,
+      "projected_depth_mm": 941.757145313294,
+      "static_model_fits": true,
+      "real_bicycle_fit_verified": false,
+      "holder_included": false,
+      "insertion_path_verified": false
+    },
+    "850": {
+      "yaw_degrees": 35.0,
+      "translation_mm": [
+        2123.6944316104386,
+        -331.5561345186369,
+        20
+      ],
+      "minimum_clearance_mm": 25.652056803869527,
+      "clearances_mm": {
+        "rear_left": 25.652056803869527,
+        "right": 25.652056803869527,
+        "back": 27.818547074089565,
+        "closed_door": 25.652056803869527,
+        "chamfer": 225.7072723294816
+      },
+      "projected_width_mm": 762.695886392261,
+      "projected_depth_mm": 919.5293961220409,
+      "static_model_fits": true,
+      "real_bicycle_fit_verified": false,
+      "holder_included": false,
+      "insertion_path_verified": false
+    }
+  }
+}

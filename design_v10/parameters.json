@@ -1,0 +1,13 @@
+{
+  "revision": "0.10",
+  "confirmed_bicycle_dimensions_mm": {"upright_maximum_depth_at_saddle": 1020, "handlebar_outer_width": 460},
+  "bicycle_model": {"handlebar_outer_width_mm": 460, "saddle_top_above_ground_mm": 1020, "wheel_outer_diameter_mm": 710, "tyre_width_mm": 45, "wheelbase_mm": 1040, "pedal_outer_width_mm": 360, "handlebar_top_above_ground_mm": 930, "placement_yaw_degrees": 0},
+  "measurement_note": "1020 mm is the user's upright bicycle depth. The legacy bicycle generator's saddle parameter is used to calibrate this depth; it is not a newly measured riding saddle height. All other bicycle geometry remains illustrative.",
+  "doors_per_closed_bay": 1,
+  "cases": {
+    "pocket": {"title": "65 cm låge + plads bag naboen", "widths_mm": [600, 750, 700, 650], "bike_depth_mm": 1000, "rear_pocket_width_mm": 200, "neighbour_carcass_depth_mm": 600, "yaw_degrees": 33},
+    "wide": {"title": "85 cm cykelfag", "widths_mm": [600, 700, 550, 850], "bike_depth_mm": 1000, "rear_pocket_width_mm": 0, "yaw_degrees": 35},
+    "deeper": {"title": "65 cm cykelfag, 8 cm frem", "widths_mm": [600, 750, 700, 650], "bike_depth_mm": 1080, "rear_pocket_width_mm": 0, "yaw_degrees": 13.5}
+  },
+  "status": "Alternatives, not a final selection. Static fit of an illustrative bicycle only; holder, hinge envelopes, opening/insertion movement and real bicycle silhouette are not verified. Dimensions exclude projecting handles. Full-height single doors need final panel and hinge specification."
+}
