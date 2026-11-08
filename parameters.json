@@ -1,0 +1,19 @@
+{
+  "revision": "0.1",
+  "units": "mm",
+  "status": "Concept only - all dimensions provisional",
+  "overall_width": 4500,
+  "height": 2500,
+  "depth": 1000,
+  "alcove_width": 1000,
+  "closed_modules": 4,
+  "plywood_thickness": 18,
+  "back_thickness": 9,
+  "plinth_height": 80,
+  "top_allowance": 30,
+  "upper_cupboard_split": 2050,
+  "door_gap": 3,
+  "alcove_shelf_depth": 350,
+  "entrance_door_width": 850,
+  "illustrative_open_angle_degrees": 120
+}
