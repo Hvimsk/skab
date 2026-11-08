@@ -1,0 +1,15 @@
+{
+  "revision": "0.6",
+  "height": 2300,
+  "ceiling": 2550,
+  "depth_with_doors": 1000,
+  "carcass_depth": 980,
+  "panel": 18,
+  "back": 9,
+  "module_width": 700,
+  "alcove_width": 600,
+  "overall_width": 2700,
+  "status": "Approximate corner confirmed: 280 mm along rear wall and 340 mm outward. Last 700 mm bay reserved empty for bicycle; fit not yet verified.",
+  "corner_along_back": 280,
+  "corner_out_from_back": 340
+}

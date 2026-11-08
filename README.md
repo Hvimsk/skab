@@ -1,3 +1,29 @@
+# Current revision: v0.6 — corrected corner and reserved bicycle bay
+
+Latest: output/v06/Cabinet_Bike_Bay_v06.png, Cabinet_Plan_v06.png and
+Cabinet_v06.step. The corner is now a LOCAL rear-right cut: 280 mm along the
+rear wall and 340 mm perpendicular outward, confirmed approximately by the user.
+It no longer slopes across the full cabinet depth. Source: design_v06/build.py
+and parameters.json; same rendering dependencies as v0.5.
+
+The right-hand 700 mm outer bay is reserved for an upright bicycle, front wheel
+up. Intermediate shelves are removed, with no centre door mullion. Nominal clear
+width away from fittings is 664 mm and maximum carcass depth inside the 9 mm back
+is 971 mm; the corner chamfer further reduces the rear space. No bicycle or rack
+has been modelled yet. The supplied 980 mm saddle height is insufficient to prove
+fit or the insertion/rotation path. Need actual upright bicycle height, maximum
+projection/depth and handlebar/pedal width; then choose bay width and holder.
+Any holder needs an appropriately designed load path to the wall/reinforcement,
+not merely the thin back panel. Hinges, door opening and floor protection remain
+unresolved. This remains a design study, not an order-ready cutting/drilling plan.
+
+All four front concepts remain alternatives in v0.5. Plain A is used only as the
+neutral v0.6 STEP facade, not a user-selected finish. Side-access wardrobe remains
+600 mm outer length, 2700 mm total, 2300 mm box height, 2550 mm ceiling. Floor
+assembly and separate painted head infill are unchanged. Tag v0.6 records revision.
+
+---
+
 # Current revision: v0.5 — 270 cm cabinet and four front studies
 
 The latest comparison is output/v05/Cabinet_Front_Options_v05.png. Individual
