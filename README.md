@@ -1,5 +1,12 @@
 # Skab — 270 cm opbevaringsvæg
 
+**Ny agent: læs [HANDOFF.md](HANDOFF.md) først.** Den samler mål, valg,
+antagelser, åbne spørgsmål og instruktioner til at genskabe CAD.
+
+**Nyeste konstruktionsretning:** Brugeren foreslår nu et træskelet bygget
+stående på stedet. [Se forslaget og afklaringerne](docs/frame-construction-proposal.md).
+Geometrien nedenfor er stadig v0.11 med pladekasser; skelettet er endnu ikke tegnet.
+
 Parametrisk CadQuery-projekt med sidevendt entrégarderobe og en oprejst cykel
 længst til højre. **Aktuel revision: v0.11.** Løsningen med cykellomme bag naboskabet er valgt.
 
@@ -67,14 +74,15 @@ og planprojektioner af samme geometri. Farver og træstruktur er illustrative.
 VTK kræver et fungerende OpenGL/EGL-miljø. DejaVu Sans forventes under
 `/usr/share/fonts/truetype/dejavu/`.
 
-## Fælles konstruktion
+## Konstruktion i den eksisterende v0.11-model
 
 2700 mm samlet bredde, 2300 mm kasser, 2550 mm loft, 18 mm sider, 36 mm ved
 almindelige dobbelte modulskel og 9 mm bagplader. Kassedybden er som udgangspunkt
 980 mm, 1000 mm til lågefront; C afviger lokalt ved cyklen. Højre baghjørne
 skæres af 280 mm langs bagvæggen og 340 mm ud fra den.
 
-Kasserne samles på gulvet og rejses hver for sig. Låger, løse hylder og
+Den tidligere plan var at samle kasserne på gulvet og rejse dem hver for sig.
+Det nye skeletforslag ovenfor erstatter denne retning, men er endnu ikke modelleret. Låger, løse hylder og
 vægmalt topinddækning monteres bagefter. A's L-form kræver ekstra detaljer ved
 returpladen; ingen revision er en produktionsklar skæreliste.
 
