@@ -5,7 +5,9 @@ antagelser, åbne spørgsmål og instruktioner til at genskabe CAD.
 
 **Nyeste konstruktionsretning:** Brugeren foreslår nu et træskelet bygget
 stående på stedet. [Se forslaget og afklaringerne](docs/frame-construction-proposal.md).
-Geometrien nedenfor er stadig v0.11 med pladekasser; skelettet er endnu ikke tegnet.
+Det nye [CAD-principudsnit](deliverables/construction_v12/Back_Panel_Construction_v12.png)
+viser sokkel, stolper og bagplademontage indefra. [Detaljenoter](docs/back-panel-and-plinth-v12.md).
+Hele skabet nedenfor er stadig v0.11; skelettet er endnu ikke indarbejdet i cykelmodellen.
 
 Parametrisk CadQuery-projekt med sidevendt entrégarderobe og en oprejst cykel
 længst til højre. **Aktuel revision: v0.11.** Løsningen med cykellomme bag naboskabet er valgt.
@@ -62,6 +64,9 @@ ophæng, hængsler og bevægelsen ind og ud er endnu ikke afprøvet.
 - [Virkelige projekter til inspiration](docs/inspiration.md)
 
 ## Genskab modellen
+
+`python construction_v12/build.py` genskaber det isolerede samlingsprincip.
+
 
 ```sh
 python -m pip install -r requirements.txt

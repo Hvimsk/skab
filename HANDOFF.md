@@ -9,20 +9,35 @@ Læs denne fil først. Brugerens nyere beskeder har altid forrang.
 Repo: **Hvimsk/skab**, branch **main**. Brugeren har udtrykkeligt tilladt, at
 projektets kode, tegninger, noter og øvrigt materiale lægges her.
 
-**Seneste CAD-geometri er v0.11**, med større cykellomme bag naboskabet.
-**Seneste konstruktionsønske er nyere end CAD-modellen:** Brugeren foreslår
-nu at bygge et træskelet stående på stedet, fastgjort til væg og ved gulvet,
-med skilleplader og en topplade. Dette erstatter retningen med selvstændige
-kasser samlet på gulvet og rejst. Skeletkonstruktionen er endnu ikke tegnet
-eller dimensioneret. Den aktuelle opdatering dokumenterer overgangen, uden
-at lade som om de eksisterende STEP-filer viser det nye skelet.
+**Seneste samlede skabsgeometri er v0.11**, med større cykellomme bag naboen.
+**Nyeste konstruktionsdetalje er construction_v12**: et isoleret principudsnit
+med sokkel, stolper, top-/bundstykker og bagplade på lægter, monteret indefra.
+Det er IKKE hele skabet ombygget til skelet, og cykelpasformen er ikke genberegnet.
 
-Næste opgave er at afklare brugerens stolpe/bundplade-samling og omsætte
-skeletprincippet til en CAD-detalje. Bevar den valgte ruminddeling og beregn
-pladsen på ny, når stolper, lægter og hængsler er indtegnet. En stolpe i
-cykelfaget kan bruge den nyligt vundne pedalplads.
+Brugeren har nu præciseret:
+- Soklen ønskes 40–50 mm høj, med plastikkiler UNDER soklen mod gulvet.
+- Ovenpå ønskes en tynd krydsfinérplade som skabets bund. Tykkelse er ikke valgt.
+- Væggen er ifølge brugeren MASSIVE MURSTEN. Gulvopbygningen er stadig ukendt.
+- Røde markeringer viser stolper foran og stykker langs skillepladers top/bund.
+  Se `references/user-frame-markup.png`; billedet er en konstruktionsreference,
+  ikke en ny fordeling eller orientering af garderoben.
+- Et bageste lodret stykke overvejes især som fastgørelse for bagplader.
 
-Læs også [det nye konstruktionsforslag](docs/frame-construction-proposal.md).
+Næste opgave er at udbrede skelettet til den accepterede geometri, fastlægge
+bærende understøtning og forbindelser og genkontrollere cykel og låger.
+En tynd bundplade kan ikke regnes som bærende hen over frie spænd under stolper.
+Sokkelrammen og opklodsningen skal stå under de bærende dele.
+
+Bagpladeforslaget er skruer fra INDERSIDEN ind i lægter ved bagvæggen. Alle
+lægter skal have forsider i samme plan; pladekanter og samlinger understøttes.
+Den blå lægte i detaljen er vist 30 mm dyb og bagpladen 9 mm; dette er
+illustrationsmål, ikke en godkendt konstruktion. Et 30 mm fremrykket bagpanel
+kan bruge cyklens frigang: tilføj ikke denne dybde til v0.11 uden ny kontrol.
+Vist bund er 18 mm og sokkel 45 mm plus 8 mm symbolsk opklodsning. Ingen af
+illustrationens fastgørelsesdimensioner er en indkøbs-/skrueplan.
+
+Læs [konstruktionsnoten](docs/frame-construction-proposal.md) og
+[bagplade/sokkel-noten](docs/back-panel-and-plinth-v12.md).
 
 ## 2. Formål og brugerpræferencer
 
@@ -149,6 +164,12 @@ til naboens 500 mm kasse; indbygningsmål og frigang ved lågen skal kontrollere
 
 ## 7. Filer og reproduktion
 
+- `construction_v12/build.py`: isoleret samlingsdetalje, ikke fuldt skab.
+- `deliverables/construction_v12/`: CAD-billede, STEP-ZIP og detaljestatus.
+- `references/user-frame-markup.png`: brugerens uændrede markeringer.
+- `docs/back-panel-and-plinth-v12.md`: seneste forklaring og målenes status.
+
+
 - `design_v11/parameters.json`: nyeste layoutændring og målstatus.
 - `design_v11/build.py`: seneste CAD-generator, genbruger v0.10/v0.8/v0.7.
 - `deliverables/v11/validation.json`: præcise kontroller og begrænsninger.
@@ -202,9 +223,9 @@ Oprindelig v0.1–v0.6-historik ligger også som Git-bundle under `archive/`.
 
 ## 9. Hvad der endnu ikke er afklaret
 
-- Betydningen af brugerens nye flade plade og stolpesamling: gulvstående
-  bundplade, egentligt gulvanker eller forbindelse til skillepladen?
-- Vægmateriale og gulvopbygning; ingen forankring er valgt eller beregnet.
+- Samlinger mellem stolper, bund/topstykker, skilleplader og sokkel.
+- Gulvopbygning og eventuelt behov for gulvankring. Væggen er nu oplyst som
+  massiv mursten; ankrenes type, antal og dimension er ikke valgt.
 - Skelettets dimensioner, afstivning, samlinger og skillepladers tykkelse.
 - Faktisk loft/fald/ujævnt gulv, installationer og endelig rumopmåling.
 - Dørflytning og præcis åbning/svingbane ved entréen.

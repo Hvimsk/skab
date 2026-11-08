@@ -1,0 +1,19 @@
+{
+  "scope": "isolated principle detail; not integrated with bicycle or full cabinet",
+  "wall": "solid brick per user",
+  "user_plinth_height_range_mm": [
+    40,
+    50
+  ],
+  "illustrative_dimensions_mm": {
+    "plinth_frame_height": 45,
+    "packing": 8,
+    "bottom": 18,
+    "back": 9,
+    "rear_batten_depth": 30,
+    "post": 45
+  },
+  "valid_solids": 38,
+  "structural_design_verified": false,
+  "full_cabinet_clearances_rechecked": false
+}

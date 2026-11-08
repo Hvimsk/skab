@@ -6,8 +6,9 @@ and the relevant decision notes. The latest user messages override these notes.
 - Communicate in Danish unless the user switches language.
 - Preserve the accepted layout, door count, entrance orientation and bicycle
   measurements. Distinguish user measurements from illustrative geometry.
-- Latest geometry is v0.11. The latest construction direction is NEWER than
-  that geometry: an in-place timber frame proposed on 8 November 2026. Do not
+- Latest full-cabinet geometry is v0.11. construction_v12 is an isolated
+  frame/back-panel detail; it is not integrated with the bicycle. User has
+  confirmed solid brick and a 40–50 mm plinth with plastic packers underneath. Do not
   treat the old double-sided boxes or floor-raising sequence as binding.
 - Never shrink a bicycle or omit a collision merely to make a render fit.
 - Use actual CAD geometry for technical renders. Keep revisions reproducible.

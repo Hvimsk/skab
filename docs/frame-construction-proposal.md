@@ -31,3 +31,16 @@ Dette er ikke et produktvalg eller en anbefaling af en bestemt DuoPower-størrel
 Næste afklaring: Er den flade plade en bundplade på gulvet, og sidder søjlen
 ved skabets forkant? Derefter kan én skillevæg/stolpe/top-samling tegnes i CAD,
 før resten af skelettet udbredes til alle fag.
+
+
+## Seneste præcisering — erstatter de åbne tolkninger ovenfor
+
+Brugeren ønsker en 40–50 mm sokkel, plastikkiler nedenunder og en tynd bundplade
+ovenpå. Væggen er massiv mursten. [Brugerens markeringer](../references/user-frame-markup.png)
+viser forreste stolper samt stykker langs skillepladens top og bund. Et bageste
+stykke kan bruges til bagplademontage. Det er ikke længere nødvendigt at spørge,
+om vægtypen eller hvor kilerne skal ligge.
+
+Se [v0.12-principdetaljen](back-panel-and-plinth-v12.md). Den forklarer bagplader
+skruet fra skabets inderside og understøtning under skilleplader/stolper.
+Den samlede skeletmodel, fastgørelser og genkontrol af cykelplads mangler stadig.
