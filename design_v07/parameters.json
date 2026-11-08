@@ -1,0 +1,19 @@
+{
+  "revision": "0.7",
+  "height": 2300,
+  "ceiling": 2550,
+  "carcass_depth": 980,
+  "depth_with_doors": 1000,
+  "panel": 18,
+  "back": 9,
+  "overall_width": 2700,
+  "corner_along_back": 280,
+  "corner_out_from_back": 340,
+  "handlebar_max_width": 500,
+  "layouts": {
+    "A": {"widths": [600, 850, 650, 600], "title": "85 + 65 cm opbevaring", "note": "60 cm cykelfag — første forslag"},
+    "B": {"widths": [600, 1000, 500, 600], "title": "100 + 50 cm opbevaring", "note": "Bredt fag og ét smalt fag"},
+    "C": {"widths": [600, 800, 650, 650], "title": "80 + 65 cm opbevaring", "note": "65 cm cykelfag — mere spillerum"}
+  },
+  "status": "Layout studies only. Handlebar width confirmed at maximum 500 mm; bicycle footprint, holder, insertion path and hardware not verified. No front finish selected."
+}

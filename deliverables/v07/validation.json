@@ -1,0 +1,35 @@
+{
+  "A": {
+    "widths_mm": [
+      600,
+      850,
+      650,
+      600
+    ],
+    "bike_clear_width_before_fittings_mm": 564,
+    "valid_solids": 59,
+    "bicycle_fit_verified": false
+  },
+  "B": {
+    "widths_mm": [
+      600,
+      1000,
+      500,
+      600
+    ],
+    "bike_clear_width_before_fittings_mm": 564,
+    "valid_solids": 58,
+    "bicycle_fit_verified": false
+  },
+  "C": {
+    "widths_mm": [
+      600,
+      800,
+      650,
+      650
+    ],
+    "bike_clear_width_before_fittings_mm": 614,
+    "valid_solids": 59,
+    "bicycle_fit_verified": false
+  }
+}
