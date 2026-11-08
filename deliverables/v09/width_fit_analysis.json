@@ -1,0 +1,146 @@
+{
+  "status": "Approximate bicycle only. No rack, hinges, steering changes or insertion path.",
+  "closed_door_inner_plane_y_mm": -982,
+  "back_inner_plane_y_mm": -9,
+  "available_depth_mm": 973,
+  "side_back_chamfer_margin_mm": 4,
+  "yaw_step_degrees": 0.5,
+  "bicycle_unchanged_from_v08": true,
+  "results": {
+    "600": {
+      "clear_width_mm": 564,
+      "best_static_result": {
+        "translation_mm": [
+          2371.999,
+          -367.841
+        ],
+        "front_clearance_to_closed_door_mm": -10.841,
+        "front_overlap_mm": 10.841,
+        "width_envelope_mm": 499.998,
+        "depth_envelope_mm": 979.841,
+        "fits_without_hardware": false,
+        "yaw_degrees": 0.0
+      },
+      "selected_angles": {
+        "0.0": {
+          "translation_mm": [
+            2371.999,
+            -367.841
+          ],
+          "front_clearance_to_closed_door_mm": -10.841,
+          "front_overlap_mm": 10.841,
+          "width_envelope_mm": 499.998,
+          "depth_envelope_mm": 979.841,
+          "fits_without_hardware": false,
+          "yaw_degrees": 0.0
+        },
+        "10.0": {
+          "translation_mm": [
+            2324.271,
+            -362.792
+          ],
+          "front_clearance_to_closed_door_mm": -18.001,
+          "front_overlap_mm": 18.001,
+          "width_envelope_mm": 551.211,
+          "depth_envelope_mm": 987.001,
+          "fits_without_hardware": false,
+          "yaw_degrees": 10.0
+        }
+      }
+    },
+    "650": {
+      "clear_width_mm": 614,
+      "best_static_result": {
+        "translation_mm": [
+          2321.999,
+          -367.841
+        ],
+        "front_clearance_to_closed_door_mm": -10.841,
+        "front_overlap_mm": 10.841,
+        "width_envelope_mm": 499.998,
+        "depth_envelope_mm": 979.841,
+        "fits_without_hardware": false,
+        "yaw_degrees": 0.0
+      },
+      "selected_angles": {
+        "0.0": {
+          "translation_mm": [
+            2321.999,
+            -367.841
+          ],
+          "front_clearance_to_closed_door_mm": -10.841,
+          "front_overlap_mm": 10.841,
+          "width_envelope_mm": 499.998,
+          "depth_envelope_mm": 979.841,
+          "fits_without_hardware": false,
+          "yaw_degrees": 0.0
+        },
+        "10.0": {
+          "translation_mm": [
+            2274.271,
+            -362.792
+          ],
+          "front_clearance_to_closed_door_mm": -18.001,
+          "front_overlap_mm": 18.001,
+          "width_envelope_mm": 551.211,
+          "depth_envelope_mm": 987.001,
+          "fits_without_hardware": false,
+          "yaw_degrees": 10.0
+        }
+      }
+    },
+    "700": {
+      "clear_width_mm": 664,
+      "best_static_result": {
+        "translation_mm": [
+          2271.999,
+          -367.841
+        ],
+        "front_clearance_to_closed_door_mm": -10.841,
+        "front_overlap_mm": 10.841,
+        "width_envelope_mm": 499.998,
+        "depth_envelope_mm": 979.841,
+        "fits_without_hardware": false,
+        "yaw_degrees": 0.0
+      },
+      "selected_angles": {
+        "0.0": {
+          "translation_mm": [
+            2271.999,
+            -367.841
+          ],
+          "front_clearance_to_closed_door_mm": -10.841,
+          "front_overlap_mm": 10.841,
+          "width_envelope_mm": 499.998,
+          "depth_envelope_mm": 979.841,
+          "fits_without_hardware": false,
+          "yaw_degrees": 0.0
+        },
+        "10.0": {
+          "translation_mm": [
+            2224.271,
+            -362.792
+          ],
+          "front_clearance_to_closed_door_mm": -18.001,
+          "front_overlap_mm": 18.001,
+          "width_envelope_mm": 551.211,
+          "depth_envelope_mm": 987.001,
+          "fits_without_hardware": false,
+          "yaw_degrees": 10.0
+        },
+        "15.0": {
+          "translation_mm": [
+            2233.137,
+            -356.511
+          ],
+          "front_clearance_to_closed_door_mm": -21.356,
+          "front_overlap_mm": 21.356,
+          "width_envelope_mm": 606.757,
+          "depth_envelope_mm": 990.356,
+          "fits_without_hardware": false,
+          "yaw_degrees": 15.0
+        }
+      }
+    }
+  }
+}

@@ -4,3 +4,4 @@ numpy
 reportlab
 vtk>=9.5,<9.6
 Pillow
+scipy

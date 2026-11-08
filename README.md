@@ -1,8 +1,14 @@
 # Skab — 270 cm opbevaringsvæg
 
 Parametrisk CadQuery-projekt til et indbygget krydsfinérskab med sidevendt
-entrégarderobe og en oprejst cykel længst til højre. **Aktuel revision: v0.8.**
+entrégarderobe og en oprejst cykel længst til højre. **Aktuel revision: v0.9.**
 Ingen af de tre fordelinger eller en bestemt front er endeligt valgt.
+
+v0.9 undersøger 65 og 70 cm cykelfag: med den uændrede cykelmodel er dybden
+stadig begrænsningen. Lange trægreb med afrundede ender er tilføjet som nyt
+visuelt studie efter brugerens reference. [Se resultat og forudsætninger](docs/width-and-handles-v09.md).
+
+![Afrundede trægreb](deliverables/v09/Handles_Study_v09.png)
 
 ![Tre overflader og cykelstudie](deliverables/v08/Surface_Comparison_v08.png)
 
