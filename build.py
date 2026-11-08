@@ -111,6 +111,13 @@ for v in parts:
  x,y,z,w,d,h=[v[k] for k in ['x','y','z','w','d','h']]
  verts=np.array([[x,y,z],[x+w,y,z],[x+w,y+d,z],[x,y+d,z],[x,y,z+h],[x+w,y,z+h],[x+w,y+d,z+h],[x,y+d,z+h]])
  faces=[[verts[j] for j in ids] for ids in [[0,1,2,3],[4,5,6,7],[0,1,5,4],[1,2,6,5],[2,3,7,6],[3,0,4,7]]]
+ if v['kind'] in ['front','plinth','back']:
+  if v['kind']=='back' and v['name']!='Alcove_back': continue
+  faces=[faces[4]]
+ elif v['name'].startswith('Alcove_'): faces=[faces[1],faces[4],faces[5]]
+ elif v['name']=='Module_1_left': faces=[faces[5]]
+ elif v['name'].endswith('_top'): faces=[faces[1]]
+ else: continue
  all_faces.extend(faces); all_colors.extend([colors[v['kind']]]*len(faces))
 a.add_collection3d(Poly3DCollection(all_faces,facecolors=all_colors,edgecolors='#79694e',linewidths=.35))
 a.set_xlim(0,W);a.set_ylim(0,D+100);a.set_zlim(0,H);a.set_box_aspect((W,D+100,H));a.view_init(elev=15,azim=65);a.invert_xaxis();a.set_axis_off()
