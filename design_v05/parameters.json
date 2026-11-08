@@ -1,0 +1,14 @@
+{
+  "revision": "0.5",
+  "height": 2300,
+  "ceiling": 2550,
+  "depth_with_doors": 1000,
+  "carcass_depth": 980,
+  "panel": 18,
+  "back": 9,
+  "module_width": 700,
+  "alcove_width": 600,
+  "overall_width": 2700,
+  "right_setback": 600,
+  "status": "2700 mm overall width and max 600 mm alcove envelope requested. 600 mm gives 582 mm clear to end panel. Right taper remains unmeasured; 600 mm placeholder retained. Fronts are design studies, not production specs."
+}

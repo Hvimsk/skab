@@ -1,3 +1,38 @@
+# Current revision: v0.5 — 270 cm cabinet and four front studies
+
+The latest comparison is output/v05/Cabinet_Front_Options_v05.png. Individual
+renders Front_A_v05.png through Front_D_v05.png and the open view are alongside
+four named STEP assemblies. Sources: design_v05/build.py, parameters.json and
+render_functions.py. Run python design_v05/build.py with CadQuery, VTK 9.5
+(headless EGL), NumPy and Pillow; DejaVu fonts are referenced at Linux paths.
+
+User corrections: 2700 mm TOTAL length; wardrobe occupies a maximum 600 mm of
+that length and opens west, perpendicular to the main fronts. It has 582 mm clear
+from its open edge to its end panel. The 1000 mm overall cabinet depth is measured
+perpendicular to the rear wall and is a different dimension. Coat rail runs along
+that depth; illustrative 440 mm hangers demonstrate sleeve-out orientation.
+Confirm clearance with actual hangers and bulky coats before ordering.
+
+The remaining 2100 mm comprises three 700 mm boxes with six nominal 350 mm doors.
+The last box follows the previous unmeasured right-wall taper (600 mm setback).
+This taper is an illustrative placeholder, not an established room measurement.
+2300 mm box height, 2550 mm ceiling, painted infill afterwards, and floor assembly
+are retained. No separate plinth. 980 mm carcasses + 2 mm gap + 18 mm front depth
+= 1000 mm to the door face; handles project farther and are fitted after raising.
+
+A: plain wood doors. B: two-field framed appearance. C: olive-painted doors with
+wood handles. D: wooden slats over a dark backing. These are APPEARANCE STUDIES:
+the door layer thicknesses, fastening, stabilisation, hinge support and weights
+are not approved production specifications. Wood grain is a procedural render
+texture, not a sample of a chosen species or finish. Wardrobe screen remains wood
+in every variant. Doors and that screen are hidden in the open view only.
+
+All CAD solids are validated on export. Render camera and lighting are identical
+across variants. Tag v0.5 and history.bundle preserve the design history. Earlier
+versions below, especially their larger overall width, are superseded.
+
+---
+
 # Current revision: v0.4 — floor-assembled boxes
 
 Start with output/v04/Cabinet_Render_v04.png, Cabinet_Inside_v04.png and
