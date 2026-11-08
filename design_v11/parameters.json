@@ -1,0 +1,20 @@
+{
+  "revision": "0.11",
+  "selected_concept": "pocket",
+  "widths_mm": [600, 750, 700, 650],
+  "bike_depth_mm": 1000,
+  "rear_pocket_width_mm": 250,
+  "previous_rear_pocket_width_mm": 200,
+  "neighbour_carcass_depth_mm": 500,
+  "previous_neighbour_carcass_depth_mm": 600,
+  "pedal_projection_from_frame_side_mm": 160,
+  "assumed_frame_half_width_at_pedals_mm": 25,
+  "model_pedal_outer_span_mm": 370,
+  "pedal_measurement_note": "160 mm is interpreted from the OUTER SIDE of the frame to the outer pedal edge, per side. 25 mm frame half-width is an assumption. Model span is 2*(160+25)=370 mm, not a user-measured overall span. The previous model's 360 mm span is not reduced.",
+  "bicycle_upright_depth_mm": 1020,
+  "handlebar_width_mm": 460,
+  "yaw_degrees": 33,
+  "pose_source": "v0.10 pocket, retained to compare the same placement before and after moving the return",
+  "future_drawers": {"status": "Optional future retrofit, not added to CAD", "candidate_runner_lengths_mm": [400, 450], "box_width": "Determine after runner, door hinge and side spacer selection"},
+  "status": "Pocket concept accepted by user. Static CAD check with illustrative bicycle; holder, hinges, full crank rotation and insertion path remain unverified."
+}

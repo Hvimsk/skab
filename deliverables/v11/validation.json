@@ -1,0 +1,32 @@
+{
+  "confirmed_pedal_projection_mm": 160,
+  "pedal_model_note": "160 mm is interpreted from the OUTER SIDE of the frame to the outer pedal edge, per side. 25 mm frame half-width is an assumption. Model span is 2*(160+25)=370 mm, not a user-measured overall span. The previous model's 360 mm span is not reduced.",
+  "neighbour_carcass_depth_mm": 500,
+  "extra_pocket_depth_mm": 100,
+  "extra_pocket_width_mm": 50,
+  "pedal_to_stepped_partition_before_mm": {
+    "bike_pedal_-1": 164.79,
+    "bike_pedal_1": 35.46
+  },
+  "pedal_to_stepped_partition_after_mm": {
+    "bike_pedal_-1": 231.56,
+    "bike_pedal_1": 91.72
+  },
+  "cad_validation": {
+    "solid_intersections_checked": 20,
+    "bicycle_cabinet_overlap_mm3": 0,
+    "closed_door_count": 3,
+    "fixed_wardrobe_screen_count": 1,
+    "valid_solids": 151
+  },
+  "pose": [
+    2143.2993387030283,
+    -331.45055412743227,
+    20
+  ],
+  "yaw_degrees": 33,
+  "full_crank_rotation_verified": false,
+  "insertion_path_verified": false,
+  "real_bicycle_fit_verified": false,
+  "future_drawers_added": false
+}

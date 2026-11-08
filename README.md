@@ -1,21 +1,40 @@
 # Skab — 270 cm opbevaringsvæg
 
 Parametrisk CadQuery-projekt med sidevendt entrégarderobe og en oprejst cykel
-længst til højre. **Aktuel revision: v0.10.** Ingen af alternativerne er endeligt valgt.
+længst til højre. **Aktuel revision: v0.11.** Løsningen med cykellomme bag naboskabet er valgt.
 
 Nyeste cykelmål: **102 cm maksimal dybde, når cyklen står på højkant, og 46 cm
 styrbredde**. Fronten har nu **én hel låge pr. lukket fag**: tre låger samt
 entrégarderobens faste skærm. Mål og lågeinddeling fra v0.8/v0.9 er historiske.
 
+
+Nabokassen er nu **50 cm dyb i stedet for 60 cm**, så cykellommen får 10 cm
+mere plads i dybden, og lommen er udvidet 5 cm til siden bag naboskabet.
+Brugerens 16 cm pedaludhæng fra stellets side er
+indarbejdet med en foreløbig stelbredde; fronten og cyklens placering er bevaret.
+
+![Mere plads ved pedalen](deliverables/v11/Pedal_Clearance_Plan_v11.png)
+
+- [v0.11: CAD-model, STEP i ZIP](deliverables/v11/Cabinet_STEP_v11.zip)
+- [Snit gennem den større cykellomme](deliverables/v11/Bicycle_Pocket_v11.png)
+- [Mål og antagelser](design_v11/parameters.json)
+- [CAD-generator v0.11](design_v11/build.py)
+- [Kontrol af pedalafstand og kollisioner](deliverables/v11/validation.json)
+- [Ændringen og køb af skinner/trækasser til senere skuffer](docs/pedals-and-future-drawers-v11.md)
+
+Skuffer er endnu ikke indbygget. Muligheden for indvendige skuffer bag de hele
+låger skal med i valget af hængsler og hyldemontering. Statisk modelpasform er
+kontrolleret; indføringsbane, ophæng og hele pedalrotationen er ikke verificeret.
+
 ![Tre cykelløsninger i plan](deliverables/v10/Bicycle_Options_Plan_v10.png)
 
 ![Én låge pr. fag](deliverables/v10/Cabinet_One_Door_Per_Bay_v10.png)
 
-## Tre muligheder
+## Tidligere sammenligning i v0.10
 
 | Forslag | Fordeling, cm | Cykeldybde | Ændring |
 | --- | --- | ---: | --- |
-| A | 60 / 75 / 70 / 65 | 100 cm | Cykelfaget låner 20 cm bredde bag et 60 cm dybt naboskab. |
+| A (v0.10) | 60 / 75 / 70 / 65 | 100 cm | Cykelfaget låner 20 cm bredde bag naboen; nabodybden er nu ændret til 50 cm i v0.11. |
 | B | 60 / 70 / 55 / 85 | 100 cm | Bredere cykelfag og større drejevinkel. |
 | C | 60 / 75 / 70 / 65 | 108 cm | Cykelfaget flytter 8 cm frem i rummet. |
 
@@ -39,11 +58,11 @@ ophæng, hængsler og bevægelsen ind og ud er endnu ikke afprøvet.
 
 ```sh
 python -m pip install -r requirements.txt
-python design_v10/build.py
+python design_v11/build.py
 ```
 
-Det giver tre CAD-assemblies, en STEP-ZIP, tre billeder og beregninger i
-`deliverables/v10/`. Soliderne er CadQuery-geometri; billederne er VTK-renders
+Det giver den valgte CAD-assembly, en STEP-ZIP, to billeder og kontrolresultater i
+`deliverables/v11/`. `python design_v10/build.py` genskaber sammenligningen. Soliderne er CadQuery-geometri; billederne er VTK-renders
 og planprojektioner af samme geometri. Farver og træstruktur er illustrative.
 VTK kræver et fungerende OpenGL/EGL-miljø. DejaVu Sans forventes under
 `/usr/share/fonts/truetype/dejavu/`.
@@ -69,4 +88,4 @@ returpladen; ingen revision er en produktionsklar skæreliste.
 De oprindelige v0.1–v0.6-commits er importeret kronologisk i GitHub. Det
 oprindelige Git-arkiv med tags ligger også i
 [`archive/original-history-v01-v06.bundle`](archive/original-history-v01-v06.bundle).
-Tidligere mål og valg er bevaret som historik; **v0.10 har forrang**.
+Tidligere mål og valg er bevaret som historik; **v0.11 har forrang**.
