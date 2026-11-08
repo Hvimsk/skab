@@ -1,13 +1,27 @@
 # Skab — 270 cm opbevaringsvæg
 
 Parametrisk CadQuery-projekt til et indbygget krydsfinérskab med sidevendt
-entrégarderobe og en oprejst cykel længst til højre. **Aktuel revision: v0.7.**
+entrégarderobe og en oprejst cykel længst til højre. **Aktuel revision: v0.8.**
 Ingen af de tre fordelinger eller en bestemt front er endeligt valgt.
 
-![Tre fordelinger](deliverables/v07/Layout_Comparison_v07.png)
+![Tre overflader og cykelstudie](deliverables/v08/Surface_Comparison_v08.png)
+
+v0.8 undersøger natur-eg, mørk eg og valnød på v0.7's forslag A. En sort cykel
+med racerstyr er modelleret efter brugerens foto som en **forenklet illustration**.
+Kun styrets maksimale bredde på 500 mm og saddelhøjden på 980 mm er brugerens mål.
+Øvrige cykelmål er antaget. Ved den viste vinkel på 10° rager modellen ca. 22 mm
+ud over kassefronten. **Lågernes lukning og den faktiske cykels pasform er derfor
+ikke verificeret.** De lukkede overfladestudier indeholder ikke cyklen.
 
 ## Se og rediger
 
+- [Nærbillede af cyklen i et snit gennem højre fag](deliverables/v08/Bike_Closeup_v08.png)
+- [Plan med cyklens foreløbige aftryk og fremspring](deliverables/v08/Bike_Plan_v08.png)
+- [CAD med cykel, STEP i ZIP](deliverables/v08/Cabinet_Bicycle_STEP_v08.zip)
+- [Overflader og færdige fronter uden egen lakering](docs/surfaces-v08.md)
+- [Cykelmodellens antagelser og begrænsninger](docs/bicycle-v08.md)
+- [v0.8-parametre: materialestudier og cykel](design_v08/parameters.json)
+- [v0.7: tre fagfordelinger](deliverables/v07/Layout_Comparison_v07.png)
 - [Målsatte planforslag](deliverables/v07/Plan_Comparison_v07.png)
 - [Tre STEP-modeller i én ZIP](deliverables/v07/Cabinet_STEP_v07.zip)
 - [Parametre: fagbredder, mål og alternativer](design_v07/parameters.json)
@@ -34,17 +48,18 @@ låger; B's 50 cm fag får én. Cykelfaget har to låger uden en midterstolpe.
 Den bekræftede maksimale styrbredde er 50 cm. Det er ikke nok til at fastlægge
 cyklens samlede oprejste fodaftryk eller indføringsbane. En skrå placering kan
 udnytte hjørneformen, men drejer også cyklens dybde ind i fagets bredde. Derfor er
-cyklen endnu ikke indtegnet som en færdig pasform.
+cyklen i v0.8 indtegnet som et pladsstudie med tydelige antagelser.
 
 ## Byg modellen
 
 ```sh
 python -m pip install -r requirements.txt
-python design_v07/build.py
+python design_v08/build.py
 ```
 
-Det giver 3 STEP-assemblies, en samlet STEP-ZIP, seks enkelte CAD-renders,
-sammenligningsbilleder og `validation.json` i `deliverables/v07/`.
+Det giver CAD med cykel som STEP og ZIP, seks materiale-renders, nærbillede,
+plan, sammenligning og `validation.json` i `deliverables/v08/`.
+`python design_v07/build.py` genskaber de tre tidligere fagfordelinger.
 Renders bruger VTK; ved headless Linux kræves et fungerende EGL/OpenGL-miljø.
 DejaVu Sans-skrifttyper forventes under `/usr/share/fonts/truetype/dejavu/`.
 På andre systemer kan fontstierne ændres i CAD-generatoren og render-filen.

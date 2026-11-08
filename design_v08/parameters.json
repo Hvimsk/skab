@@ -1,0 +1,22 @@
+{
+  "revision": "0.8",
+  "layout": "A",
+  "widths_mm": [600, 850, 650, 600],
+  "bicycle": {
+    "handlebar_outer_width_mm": 500,
+    "saddle_top_above_ground_mm": 980,
+    "wheel_outer_diameter_mm": 710,
+    "tyre_width_mm": 45,
+    "wheelbase_mm": 1040,
+    "pedal_outer_width_mm": 360,
+    "handlebar_top_above_ground_mm": 930,
+    "placement_yaw_degrees": 10,
+    "status": "Only handlebar maximum and saddle height are user measurements. All other geometry is an illustrative drop-bar bicycle, based on the user's room photograph, not manufacturer geometry. Static CAD fit does not establish actual bicycle fit or insertion clearance."
+  },
+  "finishes": {
+    "natural_oak": {"label": "Natur-eg", "front_rgb": [0.69, 0.53, 0.34], "description": "Varm, rolig eg med mat overflade"},
+    "smoked_oak": {"label": "Mørk eg", "front_rgb": [0.37, 0.27, 0.18], "description": "Mørkere, dæmpet træ til hulestemning"},
+    "walnut": {"label": "Valnød", "front_rgb": [0.49, 0.31, 0.20], "description": "Varm brun tone og mere farvespil"}
+  },
+  "finish_status": "Representative CAD colours and procedural textures, not calibrated samples or a selected manufacturer's finish. Door thickness remains schematic at 18 mm; 19 mm purchased fronts require a construction update."
+}

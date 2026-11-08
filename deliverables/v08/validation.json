@@ -1,0 +1,25 @@
+{
+  "static_sampled_minimum_clearance_mm": -21.9,
+  "model_fits_within_carcass": false,
+  "model_protrusion_past_carcass_front_mm": 21.9,
+  "rear_axle_x_mm": 2326.3,
+  "rear_axle_y_mm": -364.7,
+  "floor_contact_z_mm": 20,
+  "envelope_width_mm": 551.2,
+  "envelope_depth_mm": 987.0,
+  "model_height_mm": 1749.9,
+  "real_bicycle_fit_verified": false,
+  "insertion_path_verified": false,
+  "yaw_degrees": 10,
+  "confirmed_bike_dimensions_mm": {
+    "handlebar_max_width": 500,
+    "saddle_riding_height": 980
+  },
+  "unmeasured_model_dimensions_mm": {
+    "wheel_diameter": 710,
+    "wheelbase": 1040,
+    "pedal_width": 360
+  },
+  "bicycle_solids": 84,
+  "finish_not_calibrated": true
+}
